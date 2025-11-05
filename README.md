@@ -1,4 +1,4 @@
-<h1 align="center">Smart GTM Agent</h1>
+<h1 align="center">GTMate A Smart GTM Agent</h1>
 <p align="center">
    <i>An AI-powered Go-To-Market Strategy Assistant for lightning-fast market intelligence & GTM execution</i>
 </p>
@@ -53,22 +53,7 @@ It combines **SmartCrawler**, **LangGraph**, and **Nebius LLMs** to generate **c
 ---
 
 
-## 📂 Project Structure
 
-```
-Smart GTM Agent/
-├── app/
-│   ├── __init__.py
-│   └── agents.py
-├── assets/
-│   └── nebius.png
-├── api.env
-├── app.py
-├── pyproject.toml
-├── uv.lock
-├── company_data.db
-└── README.md
-```
 ## How It Works
 ![smart_gtm](https://github.com/user-attachments/assets/4bf4cbf2-9d90-445f-9fe0-f6c17e02d414)
 
